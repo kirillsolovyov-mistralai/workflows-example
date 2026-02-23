@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: workflows-test
+Version: 0.1.0
+Summary: Your project description
+Author-email: Your Name <your.email@example.com>
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: mistralai-workflows>=2.0.0b4
+Requires-Dist: python-dotenv>=1.2.1
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: black>=23.0; extra == "dev"
+Requires-Dist: mypy>=1.0; extra == "dev"
+Requires-Dist: ruff>=0.1; extra == "dev"

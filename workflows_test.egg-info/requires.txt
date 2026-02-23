@@ -1,0 +1,8 @@
+mistralai-workflows>=2.0.0b4
+python-dotenv>=1.2.1
+
+[dev]
+pytest>=7.0
+black>=23.0
+mypy>=1.0
+ruff>=0.1
